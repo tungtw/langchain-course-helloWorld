@@ -1,10 +1,9 @@
 import os
+
+from dotenv import load_dotenv
 from langchain_core.prompts import PromptTemplate
 from langchain_core.runnables import chain
 from langchain_openai import ChatOpenAI
-
-
-from dotenv import load_dotenv
 
 load_dotenv()
 
